@@ -1,17 +1,29 @@
-### Welcome to the gov2button wiki!
+### Welcome to the gov2formfield wiki!
 
 ***
 ### Tag
 ***
-`<gov2button button-label=""></gov2button>`
+`<gov2formfield :action="action"></gov2formfield>`
 ***
 ### Property
 ***
-* buttonLabel ** type: String ** fungsinya untuk memberi label button
-* buttonSize: String ** fungsinya untuk memberi ukuran ** type: String
+* fieldUrl: type -> String ** //
+* action: type -> String ** //
+* show: type -> Boolean ** //
+* parent_id: type -> Number ** //
 ### Data
 ***
-* isPressed: false
+* isConfirm: false
+* isOpen: false
+* submit: 'Add'
+* fields: []
+* delData: ''
+* isDel: true
+* isHasChildren: false
+* isDisabled: []
+* form: new Form(this.fields)
+* scrollOptions: easing: 'ease-in'
+* selected: []
 ***
 ### Methods
 ***
